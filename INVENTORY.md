@@ -18,10 +18,13 @@ Transliteration und Indizes.
 - GPL-3.0;
 - Muster-Hausarbeit statt installierbarer Bibliothek;
 - `biblatex`, `bibleref-german`, Griechisch und `cjhebrew` demonstriert;
+- Commit-Historie: Initialisierung durch Benjamin Schnabel, die inhaltlichen
+  LaTeX-Dateien und Folgeänderungen überwiegend von Jonathan A. Wahl;
 - technische Konflikte und Altlasten: gleichzeitige Sprachsysteme,
   nicht eindeutig definierte TeX-Engine, Legacy-Hebräisch, fehlerhafte bzw.
   private BibTeX-Felder und keine automatisierten Tests.
 
 Der Bestand wird als Provenienz erhalten und in `TheoTeX 2` nicht stillschweigend
-überschrieben.
+überschrieben. Eine Umstellung von GPL-3.0 auf LPPL 1.3c muss deshalb mindestens
+mit Jonathan Wahl abgestimmt und dokumentiert werden.
 
