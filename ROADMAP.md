@@ -28,6 +28,7 @@
 ## Phase 3 – TheoTeX 2
 
 - aus dem Mustertext ein versioniertes LaTeX-Paket und Template machen;
+- nach Rechteklärung unter LPPL 1.3c mit ausgewiesenem Current Maintainer führen;
 - LuaLaTeX als Referenzengine, XeLaTeX als unterstützte Alternative;
 - Unicode-Hebräisch und -Griechisch mit Babel oder Polyglossia konsistent;
 - BibLaTeX/Biber-Stil aus denselben Testfällen wie CSL generieren;

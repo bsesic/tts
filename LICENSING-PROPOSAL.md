@@ -18,6 +18,7 @@ aber nicht unbemerkt in konkurrierende „TTS“-Varianten aufspalten.
 | Normativer Regeltext | CC BY-ND 4.0 | Unveränderte Weitergabe mit Namensnennung; lokal bearbeitete Kopien dürfen erstellt, aber nicht als bearbeiteter Standard verbreitet werden. |
 | Erläuterungen und Tutorials | CC BY-SA 4.0 | Übersetzungen, Lehrmaterial und Verbesserungen dürfen geteilt werden und bleiben offen. |
 | Website, Konverter und Validatoren | Apache-2.0 | Freie Softwarenutzung mit ausdrücklicher Patentlizenz und klarer Trennung von Markenrechten. |
+| TheoTeX-Paket und LaTeX-Klassen | LPPL 1.3c | Für LaTeX-Werke etablierte Lizenz mit Maintainer-Status und klarer Kennzeichnung abgeleiteter Komponenten. |
 | Offizielle CSL-Stildateien | CC BY-SA 3.0 Unported | Kompatibilität mit dem offiziellen CSL-Stil-Repository. |
 | Strukturierte Referenzdaten | erst nach Rechteprüfung; voraussichtlich CC BY 4.0 oder ODbL 1.0 | Datenbankrechte und Rechte externer Verzeichnisse müssen getrennt geprüft werden. |
 | Historische Dateien | bisherige Lizenz und Provenienz dokumentieren | Bestehende Rechte werden nicht rückwirkend übergangen. |
@@ -54,4 +55,10 @@ nicht den Eindruck einer offiziellen Ausgabe erwecken.
 4. `LICENSES/`, SPDX-Kennzeichnungen und eine Datei `REUSE.toml` einführen.
 5. Erst danach die bisherige pauschale GPL-Datei durch eine komponentengenaue
    Lizenzierung ersetzen.
+
+Für den vorhandenen GPL-3.0-Stand von `theotex` gilt derselbe Vorbehalt: Eine
+Umstellung auf LPPL 1.3c setzt die Zustimmung aller Rechteinhaber der betroffenen
+Beiträge voraus. Die LPPL verhindert keine Forks, sorgt aber dafür, dass
+abgeleitete Komponenten nicht mit der gepflegten Originalfassung verwechselt
+werden und ein Current Maintainer ausgewiesen werden kann.
 
