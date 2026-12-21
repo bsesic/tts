@@ -1,0 +1,22 @@
+name: Validate GitHub Pages draft
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject unresolved legal placeholders
+        run: |
+          if grep -R --line-number '\[\[.*\]\]' docs; then
+            echo 'Legal placeholders must be resolved before publication.'
+            exit 1
+          fi
+      - name: Check JavaScript syntax
+        run: node --check docs/assets/app.js
+
