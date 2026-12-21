@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Entwurf des Tübinger Theologischen Standards für präzises, softwaregestütztes Zitieren in Theologie und Nachbarfächern.">
+  <title>Tübinger Theologischer Standard · Entwurf</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="TTS Startseite">
+      <span class="brand-mark" aria-hidden="true">TTS</span>
+      <span><strong>Tübinger Theologischer Standard</strong><small>Arbeitsentwurf · nicht institutionell autorisiert</small></span>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#standard">Standard</a><a href="#werkzeuge">Werkzeuge</a><a href="#mitmachen">Mitmachen</a>
+    </nav>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Präzise. Nachvollziehbar. Softwarefähig.</p>
+        <h1>Ein gemeinsamer Zitierstandard für Theologie und ihre Nachbarfächer.</h1>
+        <p class="lede">TTS verbindet deutschsprachige Fußnotenpraxis mit klaren Regeln für Bibel, antike Quellen, Mehrsprachigkeit und digitale Medien.</p>
+        <div class="actions"><a class="button primary" href="#labor">Zitierbeispiele ansehen</a><a class="button" href="#status">Projektstatus</a></div>
+      </div>
+      <aside class="edition" aria-label="Entwurfsstatus"><span>Vorschau</span><strong>TTS Core 0.1</strong><p>Auf Grundlage des Entwurfs von Benjamin Schnabel und Jonathan Wahl (2016).</p></aside>
+    </section>
+
+    <section class="principles" aria-label="Grundsätze">
+      <article><span>01</span><h2>Eindeutig</h2><p>Jeder Beleg soll Quelle und Fundstelle so genau wie möglich identifizieren.</p></article>
+      <article><span>02</span><h2>Einheitlich</h2><p>Normative Regeln, Profile und lokale Erweiterungen werden sichtbar getrennt.</p></article>
+      <article><span>03</span><h2>Automatisierbar</h2><p>Ein gemeinsamer Testkatalog speist CSL, BibLaTeX, Exporte und Validatoren.</p></article>
+    </section>
+
+    <section id="standard" class="section split">
+      <div><p class="eyebrow">Standard</p><h2>Ein Kern, mehrere klar benannte Profile.</h2><p>Der Kern regelt Quellenidentifikation, Beleggenauigkeit und Interpunktion. Sprach- und Fachprofile ergänzen ihn, ohne widersprüchliche Hausstile zu erzeugen.</p></div>
+      <div class="status-list">
+        <div><strong>TTS Core</strong><span>verbindlicher gemeinsamer Kern</span></div>
+        <div><strong>TTS-DE / TTS-EN</strong><span>sprachabhängige Ausgabeformen</span></div>
+        <div><strong>Local Extension</strong><span>sofort nutzbarer, separat dokumentierter Sonderfall</span></div>
+      </div>
+    </section>
+
+    <section id="labor" class="section panel">
+      <p class="eyebrow">Zitierlabor</p><h2>Was möchten Sie zitieren?</h2>
+      <div class="tabs" role="tablist" aria-label="Quellentyp">
+        <button role="tab" aria-selected="true" data-type="book">Monografie</button>
+        <button role="tab" aria-selected="false" data-type="article">Zeitschriftenartikel</button>
+        <button role="tab" aria-selected="false" data-type="web">Webseite</button>
+        <button role="tab" aria-selected="false" data-type="media">Podcast / Video</button>
+      </div>
+      <div class="citation-card" aria-live="polite">
+        <div><small>Erstbeleg in der Fußnote</small><p id="footnote-example"></p></div>
+        <div><small>Literaturverzeichnis</small><p id="bibliography-example"></p></div>
+        <button class="copy" type="button" data-copy-target="footnote-example">Fußnote kopieren</button>
+      </div>
+    </section>
+
+    <section id="werkzeuge" class="section">
+      <div class="section-heading"><div><p class="eyebrow">Referenzwerk</p><h2>Abkürzungen schnell auflösen.</h2></div><p>Die Vorschau enthält nur wenige Testdatensätze. Rechte und Provenienz jeder späteren Datenquelle werden dokumentiert.</p></div>
+      <label class="search"><span>Abkürzung, Titel oder Fachgebiet</span><input id="abbr-search" type="search" placeholder="z. B. ZThK, RGG oder Judaistik" autocomplete="off"></label>
+      <div id="abbr-results" class="results" aria-live="polite"></div>
+    </section>
+
+    <section id="status" class="section roadmap">
+      <p class="eyebrow">Roadmap</p><h2>Vom wiedergewonnenen Entwurf zum belastbaren Release.</h2>
+      <ol><li><strong>0 · Rechte & Bestand</strong><span>Autoren, Lizenzen und Provenienz klären</span></li><li><strong>1 · Referenz-MVP</strong><span>Kernregeln, Website und CSL-Prototyp</span></li><li><strong>2 · Werkzeuge</strong><span>Suche, Validator, Exporte und Bibelstellenparser</span></li><li><strong>3 · TheoTeX 2</strong><span>Unicode-fähiges LaTeX-Paket mit Tests</span></li></ol>
+    </section>
+
+    <section id="mitmachen" class="section callout">
+      <div><p class="eyebrow">Zweifelsfall gefunden?</p><h2>Erst lokal lösen, dann zentral berichten.</h2><p>Eine konkrete Arbeit muss nicht auf eine Redaktionsrunde warten. Dokumentieren Sie die lokale Ergänzung separat und melden Sie den Fall anschließend zur Prüfung.</p></div>
+      <a class="button light" href="https://github.com/bsesic/tts/issues">Issue öffnen</a>
+    </section>
+  </main>
+
+  <footer><p>Arbeitsentwurf von Benjamin Schnabel und Jonathan Wahl.</p><nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="nutzung.html">Nutzungshinweise</a><a href="https://github.com/bsesic/tts">GitHub</a></nav></footer>
+</body>
+</html>
+
